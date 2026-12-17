@@ -19,6 +19,6 @@ omarchy theme set mason
 
 ## Contents
 
-- `colors.toml` — theme colors (dark, monochrome with blue accents)
+- `colors.toml` — theme colors (dark, monochrome, accent `#1e90ff`)
 - `icons.theme` — `Yaru-gray`
 - `backgrounds/` — 6 wallpapers and 1 animated one (`1-mono-rain-glow.mp4`, 4K matrix rain loop). Pick it with `omarchy theme bg next` or `omarchy theme bg set ~/.config/omarchy/themes/mason/backgrounds/1-mono-rain-glow.mp4`

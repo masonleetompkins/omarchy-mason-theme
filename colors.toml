@@ -1,6 +1,6 @@
 mode = "dark"
 
-accent = "#8d8d8d"
+accent = "#1e90ff"
 selection = "#123c56"
 selection_background = "#123c56"
 selection_foreground = "#ffffff"
